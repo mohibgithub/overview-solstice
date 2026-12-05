@@ -1,5 +1,7 @@
 # Solstice Analytics
 
+<img width="1027" height="1532" alt="image" src="https://github.com/user-attachments/assets/4c236886-8ea5-4558-8e23-26dbffb6293c" />
+
 Solstice Analytics is a responsive business operations dashboard built with React, TypeScript, and Vite. The current interface is branded **FlowDesk** and is a front-end prototype for managing projects, tasks, clients, team members, invoices, and sample analytics.
 
 > **Current state:** this is a browser-only demo. It starts with sample records and saves changes in the current browser's `localStorage`. There is no API, database, authentication, or live billing integration yet. Different browsers and devices do not share data.
