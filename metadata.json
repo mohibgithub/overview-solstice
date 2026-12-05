@@ -1,0 +1,8 @@
+{
+  "name": "Solstice Analytics",
+  "description": "A light, warm, high-contrast glassmorphism SaaS analytics dashboard for revenue forecasting, traffic attribution, and transaction monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
